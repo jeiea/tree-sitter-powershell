@@ -1,0 +1,19 @@
+{
+  "name": "@jeiea/tree-sitter-powershell",
+  "version": "0.38.1-jeiea.1",
+  "description": "WebAssembly build of tree-sitter-pwsh with command argument fixes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeiea/tree-sitter-powershell.git",
+    "directory": "wasm"
+  },
+  "files": ["tree-sitter-powershell.wasm", "LICENSE"],
+  "scripts": {
+    "prepack": "npx --yes tree-sitter-cli@0.27.1 build --wasm -o tree-sitter-powershell.wasm .. && cp ../LICENSE ."
+  },
+  "publishConfig": {
+    "access": "public",
+    "tag": "latest"
+  }
+}
